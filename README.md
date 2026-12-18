@@ -10,4 +10,4 @@ See my work in [naming](https://jonathanlin.studio/naming/), [logos](https://jon
 
 **Education:** BFA Communications Design, Pratt Institute. Minors in Strategic Design Innovation and Entrepreneurship.
 
-🌐 [jonathanlin.studio](https://jonathanlin.studio) · [new.studio](https://new.studio)
+🌐 [jonathanlin.studio](https://jonathanlin.studio) · [np.studio](https://np.studio)
