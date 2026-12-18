@@ -2,7 +2,7 @@
 
 # Jonathan Lin
 
-Brand designer in New York and co-founder of [New Studio Partners](https://new.studio). We build brands from 0 to 1: positioning, naming, logos, identity systems and websites.
+Brand designer in New York and co-founder of [New Partners](https://np.studio). We build brands from 0 to 1: positioning, naming, logos, identity systems and websites.
 
 See my work in [naming](https://jonathanlin.studio/naming/), [logos](https://jonathanlin.studio/logos/), and [identity systems](https://jonathanlin.studio/identity/).
 
